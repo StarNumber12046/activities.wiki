@@ -1,5 +1,5 @@
 # Test Mode
-If you need to access your server ONLY from home network, just follow the instructions in the [README] (https://github.com/starnumber12046/activities)
+If you need to access your server ONLY from home network, just follow the instructions in the [README](https://github.com/StarNumber12046/activities)
 
 # Production
 If you need to access your server from a remote network you can:
